@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="robots" content="noindex, nofollow">
-  <title>责任重构生态：京东外卖的共益突围 · MBA 案例汇报完整稿</title>
+  <title>责任重构生态：京东外卖的共益突围 · MBA 案例汇报完整稿 v2.0</title>
   <style>
     :root {
       --canvas: #e9e7e2;
@@ -12,7 +12,7 @@
       --surface-soft: #f5f4f0;
       --ink: #16181d;
       --ink-body: #3b404a;
-      --ink-muted: #565d6b;
+      --ink-muted: #525967;
       --border: #dfdcd4;
       --red: #b91c2c;
       --red-soft: #fdf2f3;
@@ -66,7 +66,7 @@
     .toolbar-badge {
       background: var(--red);
       color: #fff;
-      padding: 2px 8px;
+      padding: 2px 9px;
       border-radius: 999px;
       font-size: 12px;
       font-weight: 700;
@@ -137,14 +137,14 @@
       display: flex;
     }
 
-    /* Slide Base (16:9 proportion on desktop) */
+    /* Slide Base */
     .slide {
       background: var(--slide-bg);
       border: 1px solid var(--border);
       border-radius: 16px;
       box-shadow: 0 8px 28px rgba(22, 24, 29, 0.08);
-      min-height: 608px;
-      padding: 36px 44px 28px;
+      min-height: 610px;
+      padding: 34px 42px 26px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
@@ -162,22 +162,13 @@
       align-items: flex-start;
       justify-content: space-between;
       gap: 16px;
-      padding-bottom: 14px;
+      padding-bottom: 12px;
       border-bottom: 1px solid var(--border);
-      margin-bottom: 18px;
-    }
-
-    .kicker {
-      font-size: 11.5px;
-      font-weight: 700;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: var(--red);
-      margin-bottom: 4px;
+      margin-bottom: 16px;
     }
 
     .slide-title {
-      font-size: 22px;
+      font-size: 21.5px;
       font-weight: 800;
       line-height: 1.3;
       color: var(--ink);
@@ -199,7 +190,7 @@
     }
 
     .slide-footer {
-      margin-top: 16px;
+      margin-top: 14px;
       padding-top: 10px;
       border-top: 1px solid var(--border);
       display: flex;
@@ -214,7 +205,7 @@
       color: rgba(255, 255, 255, 0.78);
     }
 
-    /* Typography & Helpers */
+    /* Pills */
     .pill {
       display: inline-flex;
       align-items: center;
@@ -230,23 +221,25 @@
     .pill-amber { background: var(--amber-soft); color: var(--amber); border: 1px solid var(--amber-border); }
     .pill-dark { background: rgba(255, 255, 255, 0.14); color: #ffffff; border: 1px solid rgba(255, 255, 255, 0.25); }
 
+    /* Grids */
     .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
     .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
     .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
     .grid-12-8 { display: grid; grid-template-columns: 1.25fr 0.85fr; gap: 18px; }
 
+    /* Boxes */
     .box {
       background: var(--surface-soft);
       border: 1px solid var(--border);
       border-radius: 12px;
-      padding: 16px 18px;
+      padding: 15px 17px;
     }
 
     .box-white {
       background: #ffffff;
       border: 1px solid var(--border);
       border-radius: 12px;
-      padding: 16px 18px;
+      padding: 15px 17px;
     }
 
     .box-red { background: var(--red-soft); border: 1px solid var(--red-border); border-radius: 12px; padding: 14px 16px; }
@@ -297,6 +290,12 @@
       gap: 10px;
     }
 
+    .kpi-row-4 {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+    }
+
     .kpi {
       background: #ffffff;
       border: 1px solid var(--border);
@@ -306,7 +305,7 @@
     }
 
     .kpi-val {
-      font-size: 22px;
+      font-size: 21px;
       font-weight: 800;
       color: var(--navy);
       line-height: 1.2;
@@ -314,6 +313,7 @@
 
     .kpi-val.red { color: var(--red); }
     .kpi-val.teal { color: var(--teal); }
+    .kpi-val.amber { color: var(--amber); }
 
     .kpi-lbl {
       font-size: 12px;
@@ -328,7 +328,7 @@
     }
 
     th, td {
-      padding: 10px 12px;
+      padding: 9px 11px;
       border-bottom: 1px solid var(--border);
       text-align: left;
       vertical-align: top;
@@ -362,7 +362,7 @@
     .cover-sub {
       font-size: 17px;
       color: rgba(255, 255, 255, 0.88);
-      max-width: 760px;
+      max-width: 780px;
     }
 
     .cover-meta {
@@ -391,7 +391,7 @@
       line-height: 1.7;
     }
 
-    /* Section Divider Slide */
+    /* Section Divider */
     .section-divider {
       flex: 1;
       display: flex;
@@ -415,7 +415,7 @@
       font-size: 17px;
       font-weight: 600;
       color: #ffffff;
-      max-width: 820px;
+      max-width: 840px;
     }
 
     .sec-roadmap {
@@ -441,18 +441,27 @@
       font-size: 12.5px;
     }
 
-    /* Bar Chart */
+    /* Bar Charts */
     .bar-row {
       display: grid;
-      grid-template-columns: 86px 1fr 64px;
+      grid-template-columns: 118px 1fr 78px;
       align-items: center;
       gap: 10px;
       font-size: 12.5px;
-      margin-bottom: 9px;
+      margin-bottom: 8px;
+    }
+
+    .bar-row-wide {
+      display: grid;
+      grid-template-columns: 132px 1fr 82px;
+      align-items: center;
+      gap: 10px;
+      font-size: 12.5px;
+      margin-bottom: 8px;
     }
 
     .bar-track {
-      height: 16px;
+      height: 14px;
       background: #eceae4;
       border-radius: 6px;
       overflow: hidden;
@@ -509,9 +518,28 @@
       font-weight: 600;
     }
 
+    .stacked-bar {
+      display: flex;
+      gap: 3px;
+      height: 30px;
+      margin: 8px 0 6px;
+    }
+
+    .stacked-seg {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #ffffff;
+      font-size: 12px;
+      font-weight: 700;
+      white-space: nowrap;
+      padding: 4px 8px;
+      border-radius: 6px;
+    }
+
     @media (max-width: 860px) {
       .slide { padding: 24px 20px 20px; min-height: auto; }
-      .grid-2, .grid-3, .grid-4, .grid-12-8, .chain-grid, .cover-meta, .sec-roadmap {
+      .grid-2, .grid-3, .grid-4, .grid-12-8, .chain-grid, .cover-meta, .sec-roadmap, .kpi-row-4 {
         grid-template-columns: 1fr;
       }
       .cover-title { font-size: 28px; }
@@ -528,14 +556,14 @@
 <body>
   <div class="toolbar">
     <div class="toolbar-left">
-      <span class="toolbar-badge">MBA 完整汇报稿 v1.0</span>
-      <span>责任重构生态：京东外卖的共益突围（15 页｜内容确认后可直接转 PPT）</span>
+      <span class="toolbar-badge">MBA 完整汇报稿 v2.0（含 N=38 一手实证）</span>
+      <span>责任重构生态：京东外卖的共益突围（16 页｜确认后直接转 PPT）</span>
     </div>
     <div class="toolbar-controls">
       <button class="btn active" id="btnScroll" onclick="setMode('scroll')">全文滚动审阅</button>
       <button class="btn" id="btnPresent" onclick="setMode('present')">逐页演示模式</button>
       <button class="btn" id="btnPrev" onclick="stepSlide(-1)" style="display:none;">← 上一页</button>
-      <span class="slide-counter" id="counter">共 15 页</span>
+      <span class="slide-counter" id="counter">共 16 页</span>
       <button class="btn" id="btnNext" onclick="stepSlide(1)" style="display:none;">下一页 →</button>
     </div>
   </div>
@@ -549,15 +577,15 @@
           <span class="pill pill-dark">哈尔滨工业大学（深圳）2026 级综合 MBA · 《企业社会责任与商业伦理》案例作业</span>
         </div>
         <h1 class="cover-title">责任重构生态：<br>京东外卖的共益突围</h1>
-        <p class="cover-sub">从行业影响、风险拆解到经济目标与社会责任的动态平衡<br>——基于案例思考题第 3 题、第 4 题的商业伦理深度分析</p>
+        <p class="cover-sub">从行业影响、风险拆解到经济目标与社会责任的动态平衡<br>——基于案例思考题第 3 题、第 4 题的理论剖析与一手实证调研（N = 38）</p>
 
         <div class="cover-meta">
           <div>
-            <div class="cover-meta-lbl">授课教师与案例来源</div>
+            <div class="cover-meta-lbl">授课教师与证据来源</div>
             <div class="cover-meta-val">
               授课教师：段云 教授<br>
               教学案例：CMCC《责任重构生态：京东外卖的共益突围》<br>
-              提交时间：2026 年 12 月
+              补充实证：本组一手消费者与职场调研（N = 38，2026.12）
             </div>
           </div>
           <div>
@@ -571,7 +599,7 @@
       </div>
       <div class="slide-footer">
         <span>《企业社会责任与商业伦理》小组案例汇报</span>
-        <span>01 / 15</span>
+        <span>01 / 16</span>
       </div>
     </section>
 
@@ -579,46 +607,46 @@
     <section class="slide">
       <div class="slide-header">
         <div>
-          <h2 class="slide-title">作答原题与全篇核心论证主线</h2>
-          <p class="slide-sub">先立判断，再拆事实：围绕“商业向善值不值”与“如何让向善在商业逻辑里站稳”构建双段闭环</p>
+          <h2 class="slide-title">作答原题、研究方法与全篇核心论证主线</h2>
+          <p class="slide-sub">三轨证据闭环：案例原文事实 × 段云教授课程理论 × 本组 N = 38 一手问卷与语音深访实证</p>
         </div>
         <span class="pill pill-red">选答 2 题 · 逐字标注</span>
       </div>
       <div class="slide-body">
         <div class="box-navy">
           <h3>本组核心判断</h3>
-          <p style="font-size: 14.5px; color: var(--navy); font-weight: 700;">
-            任何企业决策本质上都在算“值不值”，而“值不值”最终只能由商业结果证明。京东外卖用社会责任作为非对称竞争杠杆，客观上撬动了行业规则重塑；但要让“共益”不沦为阶段性烧钱，必须把善意装进能自造血的商业模式与分层治理制度中。
+          <p style="font-size: 14px; color: var(--navy); font-weight: 700;">
+            任何企业决策本质上都在算“值不值”，而“值不值”最终只能由商业结果证明。京东外卖以社会责任为非对称破局杠杆，释放了显著的行业正外部性；但一手实证揭示的“口头支持 vs 下单垫底”心智剪刀差与 82.3 亿投入失衡说明：只有把善意装进能自造血的商业模式与可验证制度中，共益才不是一阵风。
           </p>
         </div>
 
         <div class="grid-2">
           <div class="box-white">
-            <div style="margin-bottom: 8px;"><span class="pill pill-red">原题一 · 案例思考题 3（P04–P09）</span></div>
-            <h3 style="font-size: 15.5px; margin-bottom: 10px;">3. 请结合案例分析京东涉足外卖业务对该行业产生的影响及可能存在的风险？</h3>
+            <div style="margin-bottom: 8px;"><span class="pill pill-red">原题一 · 案例思考题 3（P04–P10）</span></div>
+            <h3 style="font-size: 15px; margin-bottom: 10px;">3. 请结合案例分析京东涉足外卖业务对该行业产生的影响及可能存在的风险？</h3>
             <ul class="points">
               <li><strong>商业定性（P05）</strong>：后发者借存量包袱轻与仓配基建，以 CSR 破局双寡头。</li>
               <li><strong>正向影响（P06）</strong>：鲶鱼效应倒逼佣金透明、食安升级与骑手保障破冰。</li>
-              <li><strong>风险因果链（P07–P08）</strong>：用户心智错位锁死订单密度，82.3 亿投入难摊薄。</li>
-              <li><strong>伦理思辨（P09）</strong>：情感营销反噬、骑手“近忧 vs 远虑”与跨业务一致性。</li>
+              <li><strong>风险因果链 + N=38 实证（P07–P08）</strong>：心智剪刀差锁死高频订单密度。</li>
+              <li><strong>财务透视 + 伦理思辨（P09–P10）</strong>：82.3 亿失衡与三层深度拷问。</li>
             </ul>
           </div>
 
           <div class="box-white">
-            <div style="margin-bottom: 8px;"><span class="pill pill-navy">原题二 · 案例思考题 4（P10–P15）</span></div>
-            <h3 style="font-size: 15.5px; margin-bottom: 10px;">4. 请结合案例分析企业应该如何平衡经济目标和社会责任？</h3>
+            <div style="margin-bottom: 8px;"><span class="pill pill-navy">原题二 · 案例思考题 4（P11–P16）</span></div>
+            <h3 style="font-size: 15px; margin-bottom: 10px;">4. 请结合案例分析企业应该如何平衡经济目标和社会责任？</h3>
             <ul class="points">
-              <li><strong>理论基点（P11）</strong>：卡罗尔四层责任（经济为塔基）、三重底线与底线伦理。</li>
-              <li><strong>镜像对标（P12）</strong>：胖东来 vs 京东外卖——为何前者赚大钱、后者靠输血？</li>
-              <li><strong>四大机制（P13）</strong>：塔基先行、攻坚未上线线下好店、分层共担、回归仓配。</li>
-              <li><strong>落地与结论（P14–P15）</strong>：三阶段指标治理，回应案例尾声“商业向善之问”。</li>
+              <li><strong>理论基点（P12）</strong>：卡罗尔四层责任（经济为塔基）、三重底线与底线伦理。</li>
+              <li><strong>镜像对标（P13）</strong>：胖东来 vs 京东外卖（71.0% 认同胖东来模式）。</li>
+              <li><strong>实证锚定的四大机制（P14）</strong>：质量权重 33.2%、攻坚未上线好店、分层共担。</li>
+              <li><strong>三阶段路线与结论（P15–P16）</strong>：双轨 KPI 治理，回应案例尾声之问。</li>
             </ul>
           </div>
         </div>
       </div>
       <div class="slide-footer">
-        <span>案例原文来源：CMCC《责任重构生态：京东外卖的共益突围》P14 启发思考题</span>
-        <span>02 / 15</span>
+        <span>原题逐字引自 CMCC《责任重构生态：京东外卖的共益突围》P14｜数据口径与一手调研严格区隔标注</span>
+        <span>02 / 16</span>
       </div>
     </section>
 
@@ -685,8 +713,8 @@
         </div>
       </div>
       <div class="slide-footer">
-        <span>数据严格锚定案例原文 P3–P7（京东 2024 Q3 财报整理、艾媒咨询）</span>
-        <span>03 / 15</span>
+        <span>数据来源：案例原文 P3–P7（京东 2024 Q3 财报整理、艾媒咨询）</span>
+        <span>03 / 16</span>
       </div>
     </section>
 
@@ -700,22 +728,22 @@
         </div>
         <div class="sec-roadmap">
           <div class="sec-rm-item">
-            <strong>一、商业定性（P05）</strong>
-            拆穿表象：后发者借存量包袱轻的非对称优势，以 CSR 为破局杠杆。
+            <strong>一、商业定性与正外部性（P05–P06）</strong>
+            后发者借非对称优势以 CSR 破局，倒逼双寡头在佣金、食安与社保三大维度跟进。
           </div>
           <div class="sec-rm-item">
-            <strong>二、行业正外部性（P06）</strong>
-            鲶鱼效应：倒逼双寡头在佣金、食安与骑手社保三大维度同步升级。
+            <strong>二、因果死结与 N=38 实证（P07–P08）</strong>
+            一手调研验证“73.7% 口头支持 vs 73.7% 下单排最后”的惊人心智剪刀差。
           </div>
           <div class="sec-rm-item">
-            <strong>三、风险因果链与思辨（P07–P09）</strong>
-            心智错位锁死订单密度、82.3 亿投入失衡，以及三层深层伦理拷问。
+            <strong>三、财务失衡与伦理拷问（P09–P10）</strong>
+            拆解 82.3 亿投入账本，直面情感营销反噬、骑手近忧远虑与同质化平替风险。
           </div>
         </div>
       </div>
       <div class="slide-footer">
         <span>第一部分 · 思考题 3 作答</span>
-        <span>04 / 15</span>
+        <span>04 / 16</span>
       </div>
     </section>
 
@@ -724,14 +752,20 @@
       <div class="slide-header">
         <div>
           <h2 class="slide-title">商业定性：不是纯粹公益，而是后发者的“非对称 CSR 竞争博弈”</h2>
-          <p class="slide-sub">企业是逐利组织，京东把社会责任当武器，本质是精准击打双寡头难以轻易跟进的成本软肋</p>
+          <p class="slide-sub">本组一手调研（N=38）印证：仅 5.3% 认为是“纯公益向善”，71.1% 认为是“商业博弈与社会责任兼有”</p>
         </div>
         <span class="pill pill-red">思考题 3 · 定性破题</span>
       </div>
       <div class="slide-body">
         <div class="box-navy">
-          <h3>为什么京东敢打“0 佣金 + 五险一金”？——非对称博弈的底层账本</h3>
-          <p>美团与饿了么坐拥数百万存量骑手和高度依赖佣金的盈利结构，全面缴社保或大幅降佣会直接击穿其基本盘；而京东作为<strong>新进入者</strong>，存量包袱轻、且有达达运力与 3C 主业现金流兜底，通过“道德高地 + 利益重构”实现低声量成本破圈，是极其老辣的差异化切入。</p>
+          <h3>为什么京东敢打“0 佣金 + 五险一金”？——非对称博弈账本 + 实证认知</h3>
+          <p style="margin-bottom: 8px;">美团与饿了么坐拥数百万存量骑手和佣金盈利基本盘，全面缴社保会直接击穿利润；京东作为新进入者存量包袱轻，用“道德高地 + 利益重构”实现低声量成本破圈。本组调研（N=38）中公众对 82.3 亿投入本质的判断高度理性：</p>
+          <div class="stacked-bar">
+            <div class="stacked-seg" style="width: 39.5%; background: #1b365d;">两者兼有 39.5%</div>
+            <div class="stacked-seg" style="width: 31.6%; background: #b91c2c;">差异化价格战 31.6%</div>
+            <div class="stacked-seg" style="width: 23.7%; background: #525967;">难判断 23.7%</div>
+            <div class="stacked-seg" style="width: 5.2%; background: #0f766e;" title="纯向善 5.3%">5%</div>
+          </div>
         </div>
 
         <div class="grid-3">
@@ -751,7 +785,7 @@
             <ul class="points">
               <li>2025.5.1 前入驻商家<strong>全年 0 佣金</strong>，打破行业高达 20% 的抽成惯例；</li>
               <li>仅按单收 <strong>3 元技术服务费</strong>，吸引海底捞、袁记云饺等头部连锁；</li>
-              <li>向中小商户免费开放“商羚”智能管理系统，依托主站脱敏数据精准匹配流量。</li>
+              <li>免费开放“商羚”智能管理系统，助力中小餐馆零基础数字化。</li>
             </ul>
           </div>
 
@@ -759,16 +793,16 @@
             <div style="margin-bottom: 6px;"><span class="pill pill-teal">骑手端 · 编织尊严防护网</span></div>
             <h3>“五险一金”打破零工用而不养</h3>
             <ul class="points">
-              <li>2025.3.1 起为全职骑手逐步缴五险一金，<strong>全额覆盖个人应缴部分</strong>（年增隐性收入超 1.4 万元）；</li>
+              <li>2025.3.1 起全职骑手逐步缴五险一金，<strong>全额覆盖个人部分</strong>（年增隐性收入超 1.4 万元）；</li>
               <li>兼职骑手提供意外险与健康医疗险，按单触发工伤保障；</li>
-              <li>配送时限放宽至 40 分钟、单价提 2 元，应对竞品“二选一”推出紧急援助。</li>
+              <li>配送时限放宽至 40 分钟、单价提 2 元，应对竞品“二选一”推紧急援助。</li>
             </ul>
           </div>
         </div>
       </div>
       <div class="slide-footer">
-        <span>呼应课程理论：消费者九大权利（安全/知情）、雇主伦理（维护尊严与权益）、市场竞争伦理</span>
-        <span>05 / 15</span>
+        <span>数据来源：案例原文第 4 节（P8–P11）｜调研数据来源：本组一手调研 Q10（N=38，2026.12）</span>
+        <span>05 / 16</span>
       </div>
     </section>
 
@@ -831,12 +865,12 @@
         </div>
 
         <div class="box-amber">
-          <p><strong>MBA 冷静观察：</strong>这些改善属于典型的<strong>“行业正外部性”</strong>——全行业消费者、商家和骑手都受益了，但<strong>正外部性不会自动转化为京东自身的商业护城河</strong>，当对手跟进拉平差距后，考验才真正开始。</p>
+          <p><strong>MBA 冷静观察：</strong>这些改善属于典型的<strong>“行业正外部性”</strong>——全行业消费者、商家和骑手都受益了，但<strong>正外部性不会自动转化为京东自身的商业护城河</strong>，当对手跟进拉平差距后，真正的经营考验才开始。</p>
         </div>
       </div>
       <div class="slide-footer">
         <span>数据来源：案例原文第 5.1 节（P11–P12）</span>
-        <span>06 / 15</span>
+        <span>06 / 16</span>
       </div>
     </section>
 
@@ -869,7 +903,7 @@
             <span class="chain-step-num">骨牌 03 · 网络密度不足</span>
             <div class="chain-title">冷启动与“秒切出”</div>
             <div class="chain-text">
-              道德光环带来好奇点击，但用户点进去发现“店少没得选”便切回美团/饿了么。日均单量仅为美团的 <strong>5%–10%</strong>，陷入“补贴—流失—再补贴”循环。
+              道德光环带来好奇点击，但用户点进去发现“店少没得选”便切回常用平台。日均单量仅为美团的 <strong>5%–10%</strong>，陷入“补贴—流失—再补贴”循环。
             </div>
           </div>
           <div class="chain-card">
@@ -883,27 +917,110 @@
 
         <div class="grid-2">
           <div class="box-white">
-            <h3>真实用户行为验证（小组消费者心智测试）</h3>
-            <p>哪怕高度认同京东“品质堂食 + 骑手社保”的理念，真实点单场景下的典型路径仍是：<strong>“可能会出于好奇点进去看一下，但看到附近门店太少、没什么可选的，点一下就切回常用平台了。”</strong> 这证明社会期望心智无法直接替代高频消费心智。</p>
-          </div>
-          <div class="box-red">
             <h3>政策与合规边界风险（反内卷监管）</h3>
             <p>2025 年初秋市场监管总局就“零元购”“满减混战”约谈三大平台（案例引言），释放明确信号：<strong>以低于成本的恶性补贴抢占市场已触及反不正当竞争红线</strong>（呼应课件第三章“七大非伦理竞争行为之恶性低价竞争”）。</p>
+          </div>
+          <div class="box-red">
+            <h3>实证预告：这个因果链在真实消费者中成立吗？</h3>
+            <p>为了避免纸上谈兵，本组面向 MBA 同学及职场消费者发起了 <strong>N = 38 一手问卷与语音深访调研</strong>（92.1% 为 26–45 岁主力消费人群，美团常用率 86.8%、京东外卖 44.7%），下一页数据给出了极具冲击力的验证。</p>
           </div>
         </div>
       </div>
       <div class="slide-footer">
-        <span>数据来源：案例原文第 0 节、第 5.2 节（P1、P12–P13）｜结合小组用户行为实测</span>
-        <span>07 / 15</span>
+        <span>数据来源：案例原文第 0 节、第 5.2 节（P1、P12–P13）｜实证设计：本组一手调研（N=38）</span>
+        <span>07 / 16</span>
       </div>
     </section>
 
-    <!-- SLIDE 08: Q3 FINANCIAL PERSPECTIVE -->
+    <!-- SLIDE 08: NEW EMPIRICAL SURVEY SHOWSTOPPER -->
+    <section class="slide">
+      <div class="slide-header">
+        <div>
+          <h2 class="slide-title">一手实证（N=38）：73.7% 口头愿付费，但“社会责任”在真实下单中绝对垫底</h2>
+          <p class="slide-sub">本组一手调研精准捕捉到“社会期望偏差”与“高频用户迁移壁垒”，为风险因果链提供硬核实证</p>
+        </div>
+        <span class="pill pill-amber">本组一手调研 · N = 38</span>
+      </div>
+      <div class="slide-body">
+        <div class="grid-2">
+          <div class="box-white">
+            <h3>证据 1：真实外卖决策 6 因素排序（均排 1=最重要，6=最不重要）</h3>
+            <p style="font-size: 12px; color: var(--ink-muted); margin-bottom: 10px;">态度题中 <strong>73.7%</strong> 口头同意“愿为品质与责任多付钱”，但一到真实排序：</p>
+            <div class="bar-row-wide">
+              <span>1. 商家品质与卫生</span>
+              <div class="bar-track"><div class="bar-fill" style="width: 86%; background: #1b365d;"></div></div>
+              <strong>均排 2.42</strong>
+            </div>
+            <div class="bar-row-wide">
+              <span>2. 价格实惠（37%第1）</span>
+              <div class="bar-track"><div class="bar-fill" style="width: 82%; background: #1b365d;"></div></div>
+              <strong>均排 2.58</strong>
+            </div>
+            <div class="bar-row-wide">
+              <span>3. 食品安全保障</span>
+              <div class="bar-track"><div class="bar-fill" style="width: 72%; background: #0f766e;"></div></div>
+              <strong>均排 2.95</strong>
+            </div>
+            <div class="bar-row-wide">
+              <span>4. 配送速度</span>
+              <div class="bar-track"><div class="bar-fill" style="width: 58%; background: #525967;"></div></div>
+              <strong>均排 3.42</strong>
+            </div>
+            <div class="bar-row-wide">
+              <span>5. 平台优惠力度</span>
+              <div class="bar-track"><div class="bar-fill" style="width: 42%; background: #7b8290;"></div></div>
+              <strong>均排 4.11</strong>
+            </div>
+            <div class="bar-row-wide">
+              <strong style="color: var(--red);">6. 骑手权益与责任</strong>
+              <div class="bar-track"><div class="bar-fill" style="width: 14%; background: #b91c2c;"></div></div>
+              <strong style="color: var(--red);">均排 5.53</strong>
+            </div>
+            <p style="font-size: 12px; color: var(--red); font-weight: 700; margin-top: 6px;">
+              ▶ 0.0% 将“骑手权益与社会责任”排第 1，高达 73.7%（28/38）直接排最后一名！
+            </p>
+          </div>
+
+          <div style="display: flex; flex-direction: column; gap: 12px;">
+            <div class="box-white">
+              <h3>证据 2：高频 vs 低频用户迁移意愿剪刀差（Q7 交叉分析）</h3>
+              <div class="bar-row" style="margin-top: 8px;">
+                <span>低频 ≤2次/周</span>
+                <div class="bar-track"><div class="bar-fill" style="width: 63.6%; background: #0f766e;"></div></div>
+                <strong>63.6% 会迁</strong>
+              </div>
+              <div class="bar-row">
+                <strong style="color: var(--red);">高频 ≥3次/周</strong>
+                <div class="bar-track"><div class="bar-fill" style="width: 43.8%; background: #b91c2c;"></div></div>
+                <strong style="color: var(--red);">仅 43.8%</strong>
+              </div>
+              <p style="font-size: 12.5px; color: var(--ink-body);">真正决定订单密度的<strong>高频核心人群中，56.3% 拒绝或犹豫迁移</strong>（低频人群点得少，更易凭理想表态）。</p>
+            </div>
+
+            <div class="box-red">
+              <h3>证据 3：劝退原因 Top 3（n=17 未明确迁移者）</h3>
+              <p style="margin-bottom: 6px;">
+                <strong>① 可选商家太少（58.8%）</strong> &gt; <strong>② 价格更贵（41.2%）</strong> &gt; <strong>③ 习惯现有平台（29.4%）</strong>。
+              </p>
+              <p style="font-size: 12px; color: var(--ink-body);">
+                受访者原话：“京东外卖可选择的餐厅很少，基本上点进去划几下就退出了。”（#1 金融与咨询）
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="slide-footer">
+        <span>数据来源：本组一手问卷调研（N=38，2026-12-23，覆盖深/穗/京/宁/杭等城市，Q5/Q7/Q8/Q14c/Q19）</span>
+        <span>08 / 16</span>
+      </div>
+    </section>
+
+    <!-- SLIDE 09: Q3 FINANCIAL PERSPECTIVE -->
     <section class="slide">
       <div class="slide-header">
         <div>
           <h2 class="slide-title">财务透视：82.3 亿投入 vs 27.6 亿营收，靠 3C 输血恐难持久</h2>
-          <p class="slide-sub">商业结果是最诚实的检验尺：社会责任的刚性支出必须以清晰的单位经济模型（UE）为前提</p>
+          <p class="slide-sub">68.4% 受访者认同“社会责任投入短期必然拖累盈利”——刚性支出必须以清晰的单位经济模型为前提</p>
         </div>
         <span class="pill pill-red">思考题 3 · 成本风险</span>
       </div>
@@ -929,7 +1046,7 @@
               </div>
               <div class="bar-row">
                 <span>└ 技术投入</span>
-                <div class="bar-track"><div class="bar-fill" style="width: 22.7%; background: #565d6b;"></div></div>
+                <div class="bar-track"><div class="bar-fill" style="width: 22.7%; background: #525967;"></div></div>
                 <span>18.70 亿 (23%)</span>
               </div>
               <div class="bar-row" style="margin-top: 14px; padding-top: 10px; border-top: 1px dashed var(--border);">
@@ -939,7 +1056,7 @@
               </div>
             </div>
             <p style="margin-top: 10px; font-size: 12px; color: var(--ink-muted);">
-              注：骑手社保（30.10 亿）与商户补贴（33.50 亿）两项合计 63.60 亿，占总投入的 <strong>77.3%</strong>；投入产出比约 <strong>3 : 1</strong>。
+              注：骑手社保（30.10 亿）与商户补贴（33.50 亿）合计 63.60 亿，占总投入 <strong>77.3%</strong>；投入产出比约 <strong>3 : 1</strong>。
             </p>
           </div>
 
@@ -950,23 +1067,23 @@
             </div>
             <div class="box-amber">
               <h3>隐忧 2：免佣到期后的变现悖论</h3>
-              <p>2025 年 5 月免佣窗口期后，若转向广告与技术服务费补亏，部分连锁品牌已开始抱怨“3 元服务费 + 2–3 元配送费”的实际支出反高于美团综合抽成——<strong>一旦变相涨价，“共益”口碑将瞬间反噬</strong>。</p>
+              <p>2025 年 5 月免佣窗口期后，部分连锁品牌已抱怨“3 元服务费 + 2–3 元配送费”的实际支出反高于美团综合抽成；本组调研中 <strong>36.8%</strong> 认为免佣后盈利“比较/非常困难”，变相涨价将瞬间反噬“共益”口碑。</p>
             </div>
           </div>
         </div>
       </div>
       <div class="slide-footer">
-        <span>数据来源：案例原文表 1（根据京东 2024 年年报整理所得，P13）</span>
-        <span>08 / 15</span>
+        <span>数据来源：案例原文表 1（京东 2024 年年报整理，P13）｜调研辅助：本组调研 Q12/Q14b（N=38）</span>
+        <span>09 / 16</span>
       </div>
     </section>
 
-    <!-- SLIDE 09: Q3 ETHICAL REFLECTION -->
+    <!-- SLIDE 10: Q3 ETHICAL REFLECTION -->
     <section class="slide">
       <div class="slide-header">
         <div>
           <h2 class="slide-title">深层伦理思辨：剥离道德光环后的三个现实拷问</h2>
-          <p class="slide-sub">MBA 视角的批判性思考：不仅看企业“说了什么”，更要检验“谁真正受益”以及“能否长期兑现”</p>
+          <p class="slide-sub">MBA 视角的批判性思考：不仅看企业“说了什么”，更要检验“谁真正受益”以及“壁垒能否守住”</p>
         </div>
         <span class="pill pill-amber">小组跨行业思辨</span>
       </div>
@@ -975,36 +1092,36 @@
           <div class="box-white">
             <div style="margin-bottom: 8px;"><span class="pill pill-red">拷问 01 · 道德营销边界</span></div>
             <h3>“兄弟情怀”人设的责任漂洗风险</h3>
-            <p style="margin-bottom: 8px;">企业家借“重情重义、兄弟情怀”撬动社会朴素情感本属商业营销，但若把主业增长焦虑下的扩张过度包装成道德叙事，一旦长期兑现出现落差，极易引发公众对<strong>“责任漂洗（CSR-washing）”</strong>的强烈反噬。</p>
-            <p style="font-size: 12px; color: var(--navy); font-weight: 600;">▶ 呼应课件：《子贡之问》（大众情绪不等于实质善恶）与《道德营销》诚实边界。</p>
+            <p style="margin-bottom: 8px;">企业家借“重情重义、兄弟情怀”撬动朴素情感本属商业营销，但若把主业增长焦虑下的扩张过度包装成道德叙事，一旦兑现落差显现，极易触发<strong>“责任漂洗（CSR-washing）”</strong>反噬。</p>
+            <p style="font-size: 12px; color: var(--navy); font-weight: 600;">▶ 呼应课件：《子贡之问》（大众情绪不等于实质善恶）与《道德营销》边界。</p>
           </div>
 
           <div class="box-white">
-            <div style="margin-bottom: 8px;"><span class="pill pill-navy">拷问 02 · 劳动者真实诉求</span></div>
+            <div style="margin-bottom: 8px;"><span class="pill pill-navy">拷问 02 · 劳动者异质诉求</span></div>
             <h3>骑手“近忧现金流 vs 远虑社保”张力</h3>
-            <p style="margin-bottom: 8px;">零工骑手群体高度异质化：稳定全职骑手看重五险一金（远虑），但大量流动/兼职骑手更看重<strong>每天实打实的到手现金流（近忧）</strong>——那是活下去的钱。若保障模式缺乏弹性，可能出现“平台赢了道德光环、部分底层骑手却并不买账”的错位。</p>
+            <p style="margin-bottom: 8px;">零工骑手高度异质化：稳定全职骑手看重五险一金（远虑），但大量流动/兼职骑手更看重<strong>每天实打实的到手现金流（近忧）</strong>。若保障缺乏弹性，易出现“平台赢了道德光环、底层诉求却未对齐”的错位。</p>
             <p style="font-size: 12px; color: var(--navy); font-weight: 600;">▶ 呼应课件：《雇主伦理》尊重多元与真实人文关怀。</p>
           </div>
 
           <div class="box-white">
-            <div style="margin-bottom: 8px;"><span class="pill pill-teal">拷问 03 · 跨业务一致性</span></div>
-            <h3>真担当的标尺不在“推广期让利”</h3>
-            <p style="margin-bottom: 8px;">检验一家企业的社会责任是不是真担当，不能只看新业务获客期的阶段性 0 佣金与宣传口号，而要看两个硬标准：① <strong>成熟主业</strong>（如自营/POP 商户政策与一线配送员长期薪资）是否一致；② <strong>补贴退坡后</strong>制度是否依然稳固。</p>
-            <p style="font-size: 12px; color: var(--navy); font-weight: 600;">▶ 客观肯定：京东最硬的底牌仍是改变电商版图的<strong>仓配物流基建</strong>，而非人设营销。</p>
+            <div style="margin-bottom: 8px;"><span class="pill pill-teal">拷问 03 · 一致性与可复制性</span></div>
+            <h3>“标签易被平替”与跨业务一致性</h3>
+            <p style="margin-bottom: 8px;">语音深访（#9）直指要害：若无供给或技术屏障，竞品次日即可上线同款“品质标签”平替；同时检验真担当不能只看新业务推广期让利，还要看<strong>成熟主业对商家与员工的长期制度是否一致</strong>。</p>
+            <p style="font-size: 12px; color: var(--navy); font-weight: 600;">▶ 客观肯定：京东最硬的底牌仍是<strong>仓配物流基建</strong>，而非人设营销。</p>
           </div>
         </div>
 
         <div class="quote-strip">
-          思考题 3 小结：京东外卖用 CSR 撕开了双寡头铁幕，释放了宝贵的行业正外部性；但若不解开“心智—供给—密度—成本”的商业死结，道德光环终将在财务失衡中褪色。
+          思考题 3 小结：京东外卖用 CSR 撕开了双寡头铁幕，释放了宝贵的行业正外部性；但一手实证与财务账本均表明，若不解开“心智—供给—密度—成本”的商业死结，道德光环终将在财务失衡中褪色。
         </div>
       </div>
       <div class="slide-footer">
-        <span>融合小组一线消费与跨行业实战思辨｜对接段云教授课件导论及第 1、2 章</span>
-        <span>09 / 15</span>
+        <span>融合小组跨行业思辨与语音深访洞察｜对接段云教授课件导论及第 1、2 章</span>
+        <span>10 / 16</span>
       </div>
     </section>
 
-    <!-- SLIDE 10: SECTION 2 DIVIDER -->
+    <!-- SLIDE 11: SECTION 2 DIVIDER -->
     <section class="slide slide-dark">
       <div class="section-divider">
         <div class="sec-big-num">PART 02</div>
@@ -1014,26 +1131,26 @@
         </div>
         <div class="sec-roadmap">
           <div class="sec-rm-item">
-            <strong>一、课程理论基点（P11）</strong>
+            <strong>一、课程理论基点（P12）</strong>
             回归卡罗尔四层责任、三重底线与底线伦理，厘清“盈利”与“向善”的先后与边界。
           </div>
           <div class="sec-rm-item">
-            <strong>二、胖东来镜像对标（P12）</strong>
-            为什么同样讲社会责任，胖东来赚大钱、京东外卖还在贴钱？拆出 4 个底层前提。
+            <strong>二、胖东来镜像对标（P13）</strong>
+            71.0% 认同胖东来模式——拆解为何同样讲责任，前者赚大钱、后者还在贴钱。
           </div>
           <div class="sec-rm-item">
-            <strong>三、四大机制与三阶段路线（P13–P15）</strong>
-            从老板情怀走向可计算的制度设计，让“向善”成为可持续竞争优势。
+            <strong>三、实证机制与治理路线（P14–P16）</strong>
+            基于 33.2% 质量权重与 60.5% 翻车死穴，构建可验证、可考核的三阶段平衡体系。
           </div>
         </div>
       </div>
       <div class="slide-footer">
         <span>第二部分 · 思考题 4 作答</span>
-        <span>10 / 15</span>
+        <span>11 / 16</span>
       </div>
     </section>
 
-    <!-- SLIDE 11: Q4 THEORETICAL BASELINE -->
+    <!-- SLIDE 12: Q4 THEORETICAL BASELINE -->
     <section class="slide">
       <div class="slide-header">
         <div>
@@ -1044,59 +1161,54 @@
       </div>
       <div class="slide-body">
         <div class="grid-2">
-          <!-- SVG Carroll Pyramid -->
           <div class="box-white" style="display: flex; flex-direction: column; align-items: center; justify-content: center;">
             <h3 style="align-self: flex-start; margin-bottom: 6px;">卡罗尔（Carroll）四层责任金字塔</h3>
-            <svg viewBox="0 0 420 260" width="100%" height="235" role="img" aria-label="卡罗尔四层社会责任金字塔">
-              <!-- Layer 4: Philanthropic -->
+            <svg viewBox="0 0 420 258" width="100%" height="230" role="img" aria-label="卡罗尔四层社会责任金字塔">
               <polygon points="210,12 152,66 268,66" fill="#edf8f6" stroke="#0f766e" stroke-width="1.5"/>
               <text x="210" y="45" text-anchor="middle" font-size="12" font-weight="700" fill="#0f766e">慈善责任</text>
-              <text x="210" y="60" text-anchor="middle" font-size="10" fill="#3b404a">自愿回馈 · 锦上添花</text>
-              <!-- Layer 3: Ethical -->
+              <text x="210" y="60" text-anchor="middle" font-size="10.5" fill="#3b404a">自愿回馈 · 锦上添花</text>
               <polygon points="148,72 272,72 316,126 104,126" fill="#fef6eb" stroke="#9a4a06" stroke-width="1.5"/>
               <text x="210" y="96" text-anchor="middle" font-size="13" font-weight="700" fill="#9a4a06">道德责任（理想伦理）</text>
               <text x="210" y="114" text-anchor="middle" font-size="10.5" fill="#3b404a">超越法律的公平与关怀（如全额五险一金）</text>
-              <!-- Layer 2: Legal -->
               <polygon points="100,132 320,132 364,186 56,186" fill="#eef3f9" stroke="#1b365d" stroke-width="1.5"/>
               <text x="210" y="156" text-anchor="middle" font-size="13" font-weight="700" fill="#1b365d">法律责任（底线伦理）</text>
               <text x="210" y="174" text-anchor="middle" font-size="10.5" fill="#3b404a">食安合规、反不正当竞争、依法纳税与履约</text>
-              <!-- Layer 1: Economic -->
               <polygon points="52,192 368,192 410,248 10,248" fill="#fdf2f3" stroke="#b91c2c" stroke-width="2"/>
               <text x="210" y="217" text-anchor="middle" font-size="14" font-weight="800" fill="#b91c2c">经济责任（存续塔基）</text>
               <text x="210" y="236" text-anchor="middle" font-size="11" fill="#16181d">创造利润、提升效率、跑通自造血商业模式</text>
             </svg>
           </div>
 
-          <div style="display: flex; flex-direction: column; gap: 12px;">
+          <div style="display: flex; flex-direction: column; gap: 11px;">
             <div class="box">
               <h3>1. 三重底线 &amp; ISO 26000（导论 P4–P7）</h3>
-              <p>企业须同时兼顾<strong>经济、社会、环境</strong>三重底线，遵循“担责、透明度、道德行为、尊重利益相关者利益”原则——但不以牺牲经济存续为代价。</p>
+              <p>企业须同时兼顾<strong>经济、社会、环境</strong>三重底线，遵循“担责、透明度、尊重利益相关者利益”原则——但不以牺牲经济存续为代价。</p>
             </div>
             <div class="box">
               <h3>2. 底线伦理 vs 理想伦理（导论 P49–P57）</h3>
-              <p><strong>底线伦理</strong>（食品安全、禁止剥削、反恶性低价）必须无条件守住；<strong>理想伦理</strong>（超额福利、免佣让利）须与企业盈利阶段和造血能力相匹配。</p>
+              <p><strong>底线伦理</strong>（食安、合规、反恶性低价）必须无条件守住；<strong>理想伦理</strong>（超额福利、免佣让利）须与盈利阶段和造血能力相匹配。</p>
             </div>
-            <div class="box">
-              <h3>3. 市场合作伦理 &amp; 可持续竞争优势（导论 P77 / 第 3 章）</h3>
-              <p>平台与商家、骑手应恪守<strong>平等自愿、互利共赢、共担责任</strong>；基于卓越道德的竞争优势只有在嵌入商业模式后，才是真正可持续的竞争优势。</p>
+            <div class="box-teal">
+              <h3>3. 语音深访共识（#19，制造业）</h3>
+              <p>“如果企业还没实现盈利就贸然承担很大社会责任，经营不下去就更谈不上担责；<strong>承担社会责任的前提是自身能赚钱、活下去</strong>，责任才落得到人头上。”（73.7% 认同 CSR 能带来长期利润）</p>
             </div>
           </div>
         </div>
       </div>
       <div class="slide-footer">
-        <span>理论严格对应段云教授课件：《概论》P3–P77、《公司治理与市场商业伦理实务》第 3–4 章</span>
-        <span>11 / 15</span>
+        <span>理论对应段云教授课件《概论》P3–P77、《实务》第 3–4 章｜调研辅助：N=38 Q14a &amp; Q20</span>
+        <span>12 / 16</span>
       </div>
     </section>
 
-    <!-- SLIDE 12: Q4 PANGDONGLAI BENCHMARK -->
+    <!-- SLIDE 13: Q4 PANGDONGLAI BENCHMARK -->
     <section class="slide">
       <div class="slide-header">
         <div>
           <h2 class="slide-title">跨案例镜像对标：为什么胖东来“赚着钱做责任”，京东外卖还在贴钱？</h2>
-          <p class="slide-sub">同样以社会责任为品牌核心口碑，两者的盈亏分野揭示了“经济目标与社会责任平衡”的四个硬前提</p>
+          <p class="slide-sub">本组调研中 71.0% 认同胖东来模式（无人反对），两者的盈亏分野揭示了平衡经济与责任的四个硬前提</p>
         </div>
-        <span class="pill pill-amber">MBA 深度对标</span>
+        <span class="pill pill-amber">MBA 深度对标 · 71% 认同</span>
       </div>
       <div class="slide-body">
         <div class="box-white" style="padding: 12px 14px; overflow-x: auto;">
@@ -1112,89 +1224,103 @@
             <tbody>
               <tr>
                 <td><strong>1. 塔基先后顺序</strong><br><span style="font-size:12px; color:var(--ink-muted);">（卡罗尔金字塔）</span></td>
-                <td>先靠极致选品、自营供应链和高效运营把<strong>经济责任（单店盈利）</strong>做厚，再反哺员工高薪与长假</td>
-                <td>外卖业务尚未跑通单位经济模型（82.3 亿投入 vs 27.6 亿营收），前置承担 30.1 亿刚性社保</td>
+                <td>先靠极致选品、自营供应链和高效运营把<strong>经济责任（单店盈利）</strong>做厚，再反哺高薪与长假</td>
+                <td>外卖尚未跑通单位经济模型（82.3 亿投入 vs 27.6 亿营收），前置承担 30.1 亿刚性社保</td>
                 <td><strong>塔基必须先牢</strong>：先验证自造血能力，再阶梯升级高标准理想伦理</td>
               </tr>
               <tr>
                 <td><strong>2. 善意与盈利关系</strong><br><span style="font-size:12px; color:var(--ink-muted);">（内生 vs 外挂）</span></td>
-                <td><strong>内生飞轮</strong>：善待员工 → 极致服务与无理由退货 → 顾客超高复购与自发口碑 → <strong>几乎零广告费</strong></td>
+                <td><strong>内生飞轮</strong>：善待员工 → 极致服务与无理由退货 → 超高复购与口碑自传播 → <strong>几乎零广告费</strong></td>
                 <td><strong>外挂杠杆</strong>：用免佣与社保撬动舆论与初期申请，但尚未沉淀为高频复购，反而叠加补贴成本</td>
                 <td><strong>善意必须内生化</strong>：责任动作要能直接降低获客成本或提升留存复购</td>
               </tr>
               <tr>
-                <td><strong>3. 扩张边界与节奏</strong><br><span style="font-size:12px; color:var(--ink-muted);">（克制 vs 闪电）</span></td>
-                <td><strong>极度克制</strong>：死守许昌、新乡区域深耕，把单店密度与管理半径跑透，绝不盲目全国铺开</td>
-                <td><strong>全国闪电战</strong>：直面双寡头存量红海，39 城快速铺开，导致固定成本先于订单密度爆发</td>
+                <td><strong>3. 扩张边界与节奏</strong><br><span style="font-size:12px; color:var(--ink-muted);">（局部深耕 vs 闪电）</span></td>
+                <td><strong>极度克制</strong>：深耕许昌、新乡，把单店密度与管理半径跑透（深访 #9 亦指出其局部性约束）</td>
+                <td><strong>全国闪电战</strong>：直面双寡头红海，39 城快速铺开，导致固定成本先于订单密度爆发</td>
                 <td><strong>量力而行、密度优先</strong>：在局部样板城跑正 UE，再按能力边界扩张</td>
               </tr>
               <tr>
                 <td><strong>4. 品类心智匹配</strong><br><span style="font-size:12px; color:var(--ink-muted);">（付费痛点对齐）</span></td>
-                <td>线下商超的核心焦虑是“买得放心、逛得舒心”，消费者愿意为绝对信任直接支付溢价</td>
-                <td>外卖的高频心智是“顺手、丰富、快”，单靠道德光环无法抵消入口深与小店少的体验折损</td>
+                <td>线下商超核心焦虑是“买得放心、逛得舒心”，消费者愿为绝对信任直接支付溢价</td>
+                <td>外卖高频心智是“品质、价格、快”（Q5 前三），单靠骑手社保光环难换高频迁移</td>
                 <td><strong>责任须踩中核心痛点</strong>：不能用道德叙事替代基础产品与供给体验</td>
               </tr>
             </tbody>
           </table>
         </div>
         <p style="font-size: 12px; color: var(--ink-muted);">
-          注：胖东来仅作为中国零售业公开共识的商业机制定性对标样本，不编造未经核实的财报数据；京东外卖所有定量数据均严格引自案例原文。
+          注：胖东来作为公开共识的商业机制定性对标样本，不编造外部财报数字；71.0% 认同率来自本组一手调研 Q15（N=38，很认同 42.1% + 认同 28.9%）。
         </p>
       </div>
       <div class="slide-footer">
-        <span>从个案跳出看规律：社会责任不是“成本负担”，但前提是装对商业引擎</span>
-        <span>12 / 15</span>
+        <span>从个案跳出看规律：社会责任不是“成本负担”，前提是装对商业引擎与控制扩张半径</span>
+        <span>13 / 16</span>
       </div>
     </section>
 
-    <!-- SLIDE 13: Q4 FOUR MECHANISMS -->
+    <!-- SLIDE 14: Q4 DATA-ANCHORED FOUR MECHANISMS -->
     <section class="slide">
       <div class="slide-header">
         <div>
-          <h2 class="slide-title">平衡之道：四大实操机制，把“老板情怀”转化为可计算的制度</h2>
-          <p class="slide-sub">回应京东外卖的现实困局与一般企业共性难题，构建“不靠输血也能向善”的动态平衡系统</p>
+          <h2 class="slide-title">平衡之道：实证锚定的四大实操机制，避开 60.5% 的翻车死穴</h2>
+          <p class="slide-sub">调研（N=38）揭示：平衡最易死于“流于形式（34.2%）”与“扩张稀释（26.3%）”，资源应优先投向产品质量（33.2%）</p>
         </div>
-        <span class="pill pill-teal">思考题 4 · 破局机制</span>
+        <span class="pill pill-teal">思考题 4 · 实证机制</span>
       </div>
       <div class="slide-body">
+        <div class="box-navy" style="padding: 12px 16px;">
+          <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; margin-bottom: 6px;">
+            <strong style="font-size: 13px; color: var(--navy);">一手调研（N=38）Q18 企业兼顾赚钱与担责的 100% 资源投入权重分配</strong>
+            <span style="font-size: 12px; color: var(--ink-muted);">Q13 盈利首选：广告 57.9% · 合理佣金 55.3% · 供应链集采 50.0%（仅 7.9% 赞成砍骑手保障）</span>
+          </div>
+          <div class="stacked-bar" style="margin: 4px 0 0;">
+            <div class="stacked-seg" style="width: 33.2%; background: #1b365d;">产品与服务质量 33.2%</div>
+            <div class="stacked-seg" style="width: 18.9%; background: #0f766e;">员工权益 18.9%</div>
+            <div class="stacked-seg" style="width: 17.0%; background: #b91c2c;">价格让利 17.0%</div>
+            <div class="stacked-seg" style="width: 15.9%; background: #9a4a06;">品牌传播 15.9%</div>
+            <div class="stacked-seg" style="width: 15.0%; background: #525967;">供应链 15.1%</div>
+          </div>
+        </div>
+
         <div class="grid-2">
           <div class="box-white">
-            <div style="margin-bottom: 6px;"><span class="pill pill-red">机制 01 · 责任分级</span></div>
-            <h3>塔基先行：区分“底线必守”与“理想阶梯”</h3>
-            <p>食品安全核验、明厨亮灶、拒绝恶性低价属于<strong>底线伦理</strong>，必须 100% 刚性执行；而免佣让利与超额福利属于<strong>理想伦理</strong>，应与单量规模、利润率挂钩实行阶梯触发，绝不透支企业存续能力。</p>
+            <div style="margin-bottom: 5px;"><span class="pill pill-red">机制 01 · 责任分级与盈利造血</span></div>
+            <h3>塔基先行：绝不靠砍底线扭亏，靠生态多元变现</h3>
+            <p>食安合规是<strong>底线伦理</strong>不可妥协（92.1% 反对削减骑手保障）；免佣到期后应通过<strong>广告流量 + 合理低佣 + 供应链食材集采</strong>（Q13 前三共识）实现自造血，福利随盈利阶梯升级。</p>
           </div>
 
           <div class="box-white">
-            <div style="margin-bottom: 6px;"><span class="pill pill-navy">机制 02 · 增量供给破局</span></div>
+            <div style="margin-bottom: 5px;"><span class="pill pill-navy">机制 02 · 增量供给破局</span></div>
             <h3>攻坚“至今未上外卖的线下品质好店”</h3>
-            <p>与其在存量标准化快餐里和双寡头拼价格，不如深入调研<strong>从未上线外卖的优质线下堂食店</strong>的真实卡点（怕高抽佣亏本、怕配送损口感、缺线上运营），用京东“低佣金 + 冷链温控 + 商羚数字化工具”精准破卡，打造独家增量供给护城河。</p>
+            <p>直击劝退首位“可选商家太少（58.8%）”：调研从未上线外卖的线下好店卡点（怕高抽佣、怕配送损口感、缺数字化），用低佣 + 温控履约 + 商羚工具破卡，打造<strong>竞品难以平替的独家品质供给</strong>。</p>
           </div>
 
           <div class="box-white">
-            <div style="margin-bottom: 6px;"><span class="pill pill-teal">机制 03 · 分层分类共担</span></div>
-            <h3>尊重骑手多元诉求，推行“多方共担”</h3>
-            <p>正视骑手“近忧现金流 vs 远虑社保”的差异：对稳定全职骑手推行劳动合同 + 五险一金，对兼职/众包骑手提供按单触发职业伤害险 + 灵活参保补贴，并联动<strong>政府社保试点与平台、劳动者三方共担</strong>，避免平台一力大包大揽。</p>
+            <div style="margin-bottom: 5px;"><span class="pill pill-teal">机制 03 · 分层分类共担</span></div>
+            <h3>尊重骑手多元诉求，推行“政企+分层共担”</h3>
+            <p>正视“近忧现金流 vs 远虑社保”差异：全职直签五险一金 + 兼职按单触发职业伤害险与灵活补贴，并联动政府新就业形态社保体系实现<strong>三方共担</strong>，避免平台一力大包大揽。</p>
           </div>
 
           <div class="box-white">
-            <div style="margin-bottom: 6px;"><span class="pill pill-amber">机制 04 · 锚定真能力</span></div>
-            <h3>回归仓配护城河，用效率消化责任成本</h3>
-            <p>剥离过度情绪化的人设营销，把社会责任牢牢锚定在京东最强的<strong>仓配物流与即时零售协同</strong>上：优化独立一级入口提升触达，用“3C/商超 + 餐饮”复合配送（已验证效率 +27%）降低单均履约成本，让效率红利反哺责任投入。</p>
+            <div style="margin-bottom: 5px;"><span class="pill pill-amber">机制 04 · 锚定真能力</span></div>
+            <h3>回归仓配护城河，把 33.2% 质量权重落到实处</h3>
+            <p>少做虚头巴脑的人设宣传（权重仅 15.9%），把资源集中到产品品质与履约效率：独立外卖一级入口，复用“3C/商超 + 餐饮”复合配送（+27% 效率）与冷链优势，用真效率消化责任成本。</p>
           </div>
         </div>
       </div>
       <div class="slide-footer">
-        <span>融合小组实战建议（含“攻坚未上线线下好店”增量供给与分层保障机制）</span>
-        <span>13 / 15</span>
+        <span>数据来源：本组一手调研 Q13/Q16/Q18（N=38）｜融合小组增量供给与分层共担方案</span>
+        <span>14 / 16</span>
       </div>
     </section>
 
-    <!-- SLIDE 14: Q4 PHASED ROADMAP & METRICS -->
+    <!-- SLIDE 15: Q4 PHASED ROADMAP & METRICS -->
     <section class="slide">
       <div class="slide-header">
         <div>
           <h2 class="slide-title">落地路线：分三阶段把“责任承诺”转化为可验证的经营与伦理指标</h2>
-          <p class="slide-sub">呼应课件第四章“全面社会责任管理”：将 CSR 融入战略、流程与绩效考核，避免口号化与运动式让利</p>
+          <p class="slide-sub">回应职场现实（本组调研所在公司/行业平衡度均分仅 63.3 分）：避免“上线时合规、规模后反弹”</p>
         </div>
         <span class="pill pill-navy">思考题 4 · 治理闭环</span>
       </div>
@@ -1206,7 +1332,7 @@
             <ul class="points">
               <li><strong>战略动作</strong>：不盲目全国摊大饼，精选 5–10 个高消费力核心城深耕，独立外卖一级入口；</li>
               <li><strong>供给突破</strong>：重点签约“未上外卖的线下品质堂食”，补齐现炒与多元品类；</li>
-              <li><strong>核心指标</strong>：单城订单密度、用户 30 日复购率、食安投诉率。</li>
+              <li><strong>核心指标</strong>：单城订单密度、高频用户 30 日复购率、食安投诉率。</li>
             </ul>
           </div>
 
@@ -1214,9 +1340,9 @@
             <div style="margin-bottom: 8px;"><span class="pill pill-navy">阶段二 · 规模化期（生态均衡）</span></div>
             <h3>分层保障落地，打通“高频带低频”</h3>
             <ul class="points">
-              <li><strong>战略动作</strong>：全面推行全职直签 + 兼职按单参保分层体系；用外卖高频流量反哺七鲜生鲜与 3C 即时购；</li>
-              <li><strong>商家机制</strong>：免佣到期后以透明低佣 + 数字化增值服务平滑过渡，严控隐性成本；</li>
-              <li><strong>核心指标</strong>：单均履约成本、中小商户留存率、骑手事故率与留存率。</li>
+              <li><strong>战略动作</strong>：全面推行全职直签 + 兼职按单参保分层体系；外卖高频流量反哺七鲜生鲜与 3C 即时购；</li>
+              <li><strong>商家机制</strong>：免佣到期后以透明低佣 + 供应链集采 + 广告平滑过渡，严控隐性成本；</li>
+              <li><strong>核心指标</strong>：单均履约成本、中小商户净留存、骑手事故率与留存率。</li>
             </ul>
           </div>
 
@@ -1224,25 +1350,25 @@
             <div style="margin-bottom: 8px;"><span class="pill pill-teal">阶段三 · 成熟期（制度固化）</span></div>
             <h3>盈利闭环与 ESG 透明披露常态化</h3>
             <ul class="points">
-              <li><strong>战略动作</strong>：形成独立盈利闭环，不再依赖主站输血；将骑手算法规则与食安抽检纳入常态化披露；</li>
+              <li><strong>战略动作</strong>：形成独立盈利闭环，不再依赖主站输血；将后厨巡检、算法规则纳入常态化透明披露；</li>
               <li><strong>治理升级</strong>：对接政府新就业形态社保标准，推动全行业建立公平竞争与共担准则；</li>
               <li><strong>核心指标</strong>：外卖板块净利率、跨业务 CSR 一致性评估、利益相关者满意度。</li>
             </ul>
           </div>
         </div>
 
-        <div class="box-navy">
-          <h3>双维平衡仪表盘（商业结果 × 伦理底线同步考核）</h3>
-          <p>企业高管绩效不应只挂钩 GMV 与短期利润，而应建立<strong>“经济指标（UE、复购率、订单密度）+ 伦理指标（食安合格率、骑手安全与留存、商家净留存）”</strong>双轨考核——只有被写进 KPI 和账本的善意，才经得起周期考验。</p>
+        <div class="box-amber">
+          <h3>一线管理者深访点睛（#20 汽车售后培训与服务管理，语音访谈）</h3>
+          <p>“品质堂食不能只看入驻资质，还要看后厨巡检、评分淘汰和长期复核；若只是阶段性补贴，极易出现<strong>‘上线时合规、规模后反弹’</strong>。真正的责任必须嵌入业务执行、考核与复盘闭环，成为<strong>可验证、可考核、可追溯的长期机制</strong>。”</p>
         </div>
       </div>
       <div class="slide-footer">
-        <span>呼应段云教授课件第四章：全面社会责任管理（完善公司治理、融入战略与绩效评估）</span>
-        <span>14 / 15</span>
+        <span>呼应段云教授课件第四章：全面社会责任管理｜调研辅助：N=38 Q17（63.3 分）&amp; Q20</span>
+        <span>15 / 16</span>
       </div>
     </section>
 
-    <!-- SLIDE 15: CONCLUSION & CLOSING -->
+    <!-- SLIDE 16: CONCLUSION & CLOSING -->
     <section class="slide slide-dark">
       <div class="section-divider">
         <div><span class="pill pill-dark">Conclusion · 回应案例之问</span></div>
@@ -1257,29 +1383,29 @@
         <div class="grid-4" style="margin-top: 6px;">
           <div class="sec-rm-item">
             <strong>01 · 冷静定性</strong>
-            京东入局是后发者借 CSR 杠杆的非对称博弈，客观上释放了宝贵的行业正外部性。
+            后发者借 CSR 杠杆的非对称博弈（仅 5.3% 视为纯公益），客观释放了宝贵行业正外部性。
           </div>
           <div class="sec-rm-item">
-            <strong>02 · 直面死结</strong>
-            心智错位与供给单一锁死了订单密度，82.3 亿投入失衡倒逼其摆脱输血模式。
+            <strong>02 · 实证死结</strong>
+            N=38 实证揭露“73.7% 口头支持 vs 73.7% 下单垫底”，心智与供给锁死 82.3 亿投入摊薄。
           </div>
           <div class="sec-rm-item">
             <strong>03 · 胖东来镜像</strong>
-            经济责任是塔基，善意必须内化为降本增效的飞轮，并严守扩张与能力边界。
+            经济责任是塔基，善意须内化为降本增效飞轮，并严守局部深耕与扩张能力边界。
           </div>
           <div class="sec-rm-item">
             <strong>04 · 制度闭环</strong>
-            以增量好店破局、分层多方共担与双轨 KPI 治理，把共益固化为长期竞争力。
+            以 33.2% 质量权重、攻坚未上线好店、分层共担与双轨 KPI 治理，防止“规模后反弹”。
           </div>
         </div>
 
-        <div style="margin-top: 14px; font-size: 14px; color: rgba(255,255,255,0.85);">
+        <div style="margin-top: 14px; font-size: 14px; color: rgba(255,255,255,0.88);">
           感谢段云教授审阅指导！&nbsp;｜&nbsp; 京东案例小组：刘露露、王淼、夏雪峰、王金福、陈柳霏、沈优良、余欢、梁丽萍、唐雯琪、孙福岭
         </div>
       </div>
       <div class="slide-footer">
         <span>哈尔滨工业大学（深圳）2026 级综合 MBA · 《企业社会责任与商业伦理》</span>
-        <span>15 / 15</span>
+        <span>16 / 16</span>
       </div>
     </section>
 
